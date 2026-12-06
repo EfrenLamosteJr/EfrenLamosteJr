@@ -17,7 +17,7 @@ My background in Information Technology has given me hands-on experience in rela
 
 ---
 
-### 📊 Featured Projects
+### 📊 Featured Projects/Learning Road
 
 | Project | Focus / Role | Technologies | Key Contributions |
 | :--- | :--- | :--- | :--- |
